@@ -12,6 +12,7 @@ public class BankAccount {
 		BankAccount b1=new BankAccount();
 		BankAccount b2=new BankAccount();
 		BankAccount b3=new BankAccount();
+		BankAccount b4=new BankAccount();
 		b1.accountHolderName="A";
 		b2.accountHolderName="B";
 		b3.accountHolderName="C";
