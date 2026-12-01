@@ -1,0 +1,7 @@
+.metadata/
+myfirstcorejavaproject_backup/
+bin/
+target/
+.classpath
+.project
+.settings/
