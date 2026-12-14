@@ -14,7 +14,7 @@ public class TestChEx2 {
 	public static void main(String[] args) throws IOException, InterruptedException {
 		System.out.println("main method started");
 		
-		//Unhandled Exception type IOException
+		//Unhandled Exception type    IOException
 		FileReader fr = new FileReader("D:\\COREJAVA\\D1\\newfile.txt");
 		///If path is wrong or there is no file in the folder then it terminates abnormally
 		/// To avoid abnormal termination we must use try-catch blocks
