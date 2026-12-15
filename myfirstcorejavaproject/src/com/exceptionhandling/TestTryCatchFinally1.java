@@ -10,7 +10,7 @@ public class TestTryCatchFinally1 {
 		System.out.println("Enter a welcome message");
 		String str= sc.next();
 		
-
+		
 		try {
 			System.out.println("in try");
 			System.out.println(10/0);
