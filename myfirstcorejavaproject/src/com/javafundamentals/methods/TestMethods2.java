@@ -5,7 +5,7 @@ import java.util.Scanner;
 //2.Method with no return type + with parameters
 //Write a program to calcuate the values based on input
 public class TestMethods2 {
-
+	
 	public static void main(String[] args) {
 		System.out.println("main method started");
 		Scanner sc = new Scanner(System.in);
